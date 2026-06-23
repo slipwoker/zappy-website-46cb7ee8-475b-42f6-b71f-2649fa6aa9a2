@@ -2,13 +2,13 @@
 
 A boutique meat factory/shop offering high-quality, artisanal meat products. The brand carries a premium, craft-focused identity with an emphasis on quality cuts and specialty meats, likely appealing to food enthusiasts and those seeking a more refined, curated meat-buying experience.
 
-Source: https://-46cb7ee8.zappy5.app
+Source: https://example.com
 
 ---
 
 ## התפנקו בבשר בוטיק משובח — טפניאקי
 
-URL: https://-46cb7ee8.zappy5.app
+URL: https://example.com
 Description: גלו חנות בשר בוטיק המציעה נתחים אומנותיים ומובחרים לחוויית צלייה יוקרתית. היכנסו עכשיו לטפניאקי ובחרו את הנתח המושלם לארוחה בלתי נשכחת.
 
 התפנקו בבשר בוטיק משובח — טפניאקי
@@ -487,7 +487,7 @@ Description: גלו חנות בשר בוטיק המציעה נתחים אומנ�
 
 ## צללו למלאכת הבשר המושלמת — טפניאקי
 
-URL: https://-46cb7ee8.zappy5.app/craft-quality
+URL: https://example.com/craft-quality
 Description: מאחורי כל נתח מסתתר סיפור של אומנות, דיוק ותשוקה. צפו בתהליך היצירה של בשר איכותי יוקרתי לרכישה ופגשו את הסטנדרטים הבלתי מתפשרים של טפניאקי.
 
 צללו למלאכת הבשר המושלמת — טפניאקי
@@ -969,7 +969,7 @@ Description: מאחורי כל נתח מסתתר סיפור של אומנות, �
 
 ## הכירו את הנשמה שמאחורי הקצבייה — טפניאקי
 
-URL: https://-46cb7ee8.zappy5.app/about
+URL: https://example.com/about
 Description: מפעל בוטיק שנולד מאהבה לבשר משובח ומחויבות לאיכות חסרת פשרות. למה טפניאקי היא הבחירה של בשלנים מוקפדים? קראו את הסיפור המלא שלנו.
 
 הכירו את הנשמה שמאחורי הקצבייה — טפניאקי
@@ -1410,7 +1410,7 @@ Description: מפעל בוטיק שנולד מאהבה לבשר משובח ומ�
 
 ## דברו איתנו על הנתח הבא שלכם — טפניאקי
 
-URL: https://-46cb7ee8.zappy5.app/contact
+URL: https://example.com/contact
 Description: מחפשים נתח מיוחד או רוצים להזמין בשר לאירוע מושקע? צרו קשר עם צוות המומחים של טפניאקי והתחילו לתכנן את הארוחה היוקרתית הבאה שלכם עוד היום.
 
 דברו איתנו על הנתח הבא שלכם — טפניאקי
@@ -1786,7 +1786,7 @@ Description: מחפשים נתח מיוחד או רוצים להזמין בשר 
 
 ## מוצרים
 
-URL: https://-46cb7ee8.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - טפניאקי
 
 מוצרים - טפניאקי
@@ -2042,7 +2042,7 @@ Description: המוצרים שלנו - טפניאקי
 
 ## עגלת קניות
 
-URL: https://-46cb7ee8.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - טפניאקי
@@ -2274,7 +2274,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-46cb7ee8.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - טפניאקי
@@ -2692,7 +2692,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-46cb7ee8.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - טפניאקי
@@ -2931,7 +2931,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-46cb7ee8.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - טפניאקי
@@ -3325,7 +3325,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-46cb7ee8.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - טפניאקי
@@ -3581,7 +3581,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-46cb7ee8.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - טפניאקי
@@ -3866,7 +3866,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-46cb7ee8.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - טפניאקי
 
 פרטי המוצר - טפניאקי
@@ -4100,7 +4100,7 @@ Description: פרטי המוצר - טפניאקי
 
 ## מוצרים
 
-URL: https://-46cb7ee8.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - טפניאקי
 
 מוצרים - טפניאקי
@@ -4358,7 +4358,7 @@ Description: מוצרים - טפניאקי
 
 ## מדיניות פרטיות
 
-URL: https://-46cb7ee8.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4634,7 +4634,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-46cb7ee8.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4919,7 +4919,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-46cb7ee8.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5223,7 +5223,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה | טפניאקי חנות בשר בוטיק
 
-URL: https://-46cb7ee8.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה רבה על פנייתך לטפניאקי - חנות בשר בוטיק. פנייתך התקבלה בהצלחה ונחזור אליך בהקדם.
 
 תודה רבה | טפניאקי חנות בשר בוטיק

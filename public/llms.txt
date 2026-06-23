@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://-46cb7ee8.zappy5.app
+https://example.com
 גלו חנות בשר בוטיק המציעה נתחים אומנותיים ומובחרים לחוויית צלייה יוקרתית. היכנסו עכשיו לטפניאקי ובחרו את הנתח המושלם לארוחה בלתי נשכחת.
 
 ### אומנות ואיכות
-https://-46cb7ee8.zappy5.app/craft-quality
+https://example.com/craft-quality
 מאחורי כל נתח מסתתר סיפור של אומנות, דיוק ותשוקה. צפו בתהליך היצירה של בשר איכותי יוקרתי לרכישה ופגשו את הסטנדרטים הבלתי מתפשרים של טפניאקי.
 
 ### אודות
-https://-46cb7ee8.zappy5.app/about
+https://example.com/about
 מפעל בוטיק שנולד מאהבה לבשר משובח ומחויבות לאיכות חסרת פשרות. למה טפניאקי היא הבחירה של בשלנים מוקפדים? קראו את הסיפור המלא שלנו.
 
 ### צור קשר
-https://-46cb7ee8.zappy5.app/contact
+https://example.com/contact
 מחפשים נתח מיוחד או רוצים להזמין בשר לאירוע מושקע? צרו קשר עם צוות המומחים של טפניאקי והתחילו לתכנן את הארוחה היוקרתית הבאה שלכם עוד היום.
 
 ### Products
-https://-46cb7ee8.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - טפניאקי
 
 ### Cart
-https://-46cb7ee8.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-46cb7ee8.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-46cb7ee8.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-46cb7ee8.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-46cb7ee8.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-46cb7ee8.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - טפניאקי
 
 ### Category
-https://-46cb7ee8.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - טפניאקי
 
 ### תודה רבה | טפניאקי חנות בשר בוטיק
-https://-46cb7ee8.zappy5.app/thank-you
+https://example.com/thank-you
 תודה רבה על פנייתך לטפניאקי - חנות בשר בוטיק. פנייתך התקבלה בהצלחה ונחזור אליך בהקדם.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-46cb7ee8.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-46cb7ee8.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-46cb7ee8.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -97,8 +97,8 @@ Boutique Meat Shop
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-46cb7ee8.zappy5.app/sitemap.xml
-- Robots: https://-46cb7ee8.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-46cb7ee8.zappy5.app/llms-full.txt
-- Products (JSON): https://-46cb7ee8.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-46cb7ee8.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

@@ -1,0 +1,104 @@
+# טפניאקי — Generative Engine Optimization Map
+
+> A boutique meat factory/shop offering high-quality, artisanal meat products. The brand carries a premium, craft-focused identity with an emphasis on quality cuts and specialty meats, likely appealing to food enthusiasts and those seeking a more refined, curated meat-buying experience.
+
+---
+
+## Pages
+
+### בית
+https://-46cb7ee8.zappy5.app
+גלו חנות בשר בוטיק המציעה נתחים אומנותיים ומובחרים לחוויית צלייה יוקרתית. היכנסו עכשיו לטפניאקי ובחרו את הנתח המושלם לארוחה בלתי נשכחת.
+
+### אומנות ואיכות
+https://-46cb7ee8.zappy5.app/craft-quality
+מאחורי כל נתח מסתתר סיפור של אומנות, דיוק ותשוקה. צפו בתהליך היצירה של בשר איכותי יוקרתי לרכישה ופגשו את הסטנדרטים הבלתי מתפשרים של טפניאקי.
+
+### אודות
+https://-46cb7ee8.zappy5.app/about
+מפעל בוטיק שנולד מאהבה לבשר משובח ומחויבות לאיכות חסרת פשרות. למה טפניאקי היא הבחירה של בשלנים מוקפדים? קראו את הסיפור המלא שלנו.
+
+### צור קשר
+https://-46cb7ee8.zappy5.app/contact
+מחפשים נתח מיוחד או רוצים להזמין בשר לאירוע מושקע? צרו קשר עם צוות המומחים של טפניאקי והתחילו לתכנן את הארוחה היוקרתית הבאה שלכם עוד היום.
+
+### Products
+https://-46cb7ee8.zappy5.app/products
+המוצרים שלנו - טפניאקי
+
+### Cart
+https://-46cb7ee8.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-46cb7ee8.zappy5.app/checkout
+תשלום
+
+### Login
+https://-46cb7ee8.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-46cb7ee8.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-46cb7ee8.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-46cb7ee8.zappy5.app/product/:slug
+פרטי המוצר - טפניאקי
+
+### Category
+https://-46cb7ee8.zappy5.app/category/:slug
+מוצרים - טפניאקי
+
+### תודה רבה | טפניאקי חנות בשר בוטיק
+https://-46cb7ee8.zappy5.app/thank-you
+תודה רבה על פנייתך לטפניאקי - חנות בשר בוטיק. פנייתך התקבלה בהצלחה ונחזור אליך בהקדם.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-46cb7ee8.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-46cb7ee8.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-46cb7ee8.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About טפניאקי
+A boutique meat factory/shop offering high-quality, artisanal meat products. The brand carries a premium, craft-focused identity with an emphasis on quality cuts and specialty meats, likely appealing to food enthusiasts and those seeking a more refined, curated meat-buying experience.
+
+## Target Audience
+- חובבי בשר יוקרתיים
+- פודיז עירוניים
+- שפים ביתיים
+
+## Industry
+Boutique Meat Shop
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-46cb7ee8.zappy5.app/sitemap.xml
+- Robots: https://-46cb7ee8.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-46cb7ee8.zappy5.app/llms-full.txt
+- Products (JSON): https://-46cb7ee8.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-46cb7ee8.zappy5.app/product-feed.xml
